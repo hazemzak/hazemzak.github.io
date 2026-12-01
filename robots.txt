@@ -28,4 +28,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://hazemzak.github.io/sitemap.xml
+Sitemap: https://pi.hazemzakaria.com/sitemap.xml
